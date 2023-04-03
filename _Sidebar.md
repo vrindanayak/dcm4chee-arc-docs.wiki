@@ -1,4 +1,4 @@
-![DCM4CHE](https://raw.githubusercontent.com/wiki/vrindanayak/dcm4chee-arc-docs/images/che8b.png)
+![DCM4CHE](https://raw.githubusercontent.com/wiki/vrindanayak/dcm4chee-arc-docs/images/che8b.jpg)
 
   * [Installation](./Installation)
   * [Roadmap](./Roadmap)
